@@ -37,4 +37,17 @@ Just like matter can become:
 
 Aether could exist in **eight stable resonance states**.
 
-Each resonance produced different physical effects.
+Each resonance produced different physical effects:
+
+| Resonance | Effect |
+|-----------|--------|
+| Fire | thermal acceleration |
+| Water | molecular cohesion |
+| Earth | structural density |
+| Air | pressure manipulation |
+| Lightning | electromagnetic amplification |
+| Ice | entropy reduction |
+| Nature | biological growth acceleration |
+| Shadow | energy absorption |
+
+These were called **Elemental Resonances**.
