@@ -41,6 +41,26 @@ The order of content in header files should be the following:
 
 A header file should usually only contain a single class. The exception is for internal utility classes, and small, highly relevant classes.
 
+## Function headers
+
+It's preferred to put header comments above all function definitions to describe the function. The header file only needs documentation for items that don't appear in the `.cpp` file (i.e. class, member variables, etc.). Short comments may optionally be included.
+
+Example header file function declaration:
+```cpp
+/// Gets 2D coordinates of actor
+float[2] getCoordinates(Actor actor);
+```
+Example CPP file function definition:
+```cpp
+/** Sets 2D position of actor
+ * @param actor Pointer to actor to move
+ * @param pos Position in 2D space
+ */
+void setActorPosition(Actor* actor, float pos[2]){
+    // Code here
+}
+```
+
 ## Names
 
 All names should be simple, yet descriptive. Avoid long, complicated names. If needed, use abbreviations.
