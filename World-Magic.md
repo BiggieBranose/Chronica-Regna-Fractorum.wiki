@@ -106,3 +106,106 @@ Magic in "placeholder" is:
 All fire, water, air, or earth effects are **logical results of energy acceleration, molecular manipulation, and resonance shaping**.
 
 Without catalysts or sufficient training, no one can perform magic safely.
+
+# Magic Flow Cheat Sheet
+
+This diagram summarizes the process of using magic in the world of **placeholder**, showing how Aether Flux flows from Ley Vectors through catalysts or living beings into controlled effects.
+
+---
+
+## Magic Flow Overview
+
+
+- **Ley Vectors** – natural channels of Aether Flux, flowing across the planet.  
+- **Catalyst / Living Catalyst** – focuses Aether Flux into a controllable field.  
+- **Incantation** – sets the resonance pattern of the energy.  
+- **Resonance State** – determines the elemental effect (Fire, Water, Air, etc.).  
+- **Physical Effect** – the resulting observable magic (fireball, water manipulation, etc.).  
+
+---
+
+## Detailed Steps
+
+### 1. Ley Vectors
+
+- Invisible streams of Aether Flux running through crust, oceans, and atmosphere.  
+- Intersections concentrate energy, making magic easier.  
+- Range and potency of a catalyst depend on proximity to Ley lines.
+
+---
+
+### 2. Catalyst / Living Catalyst
+
+- Rare devices that **focus Ley energy** into a controllable volume.  
+- Living catalysts (Titans, dragons) naturally resonate in a specific elemental state.  
+- The user must mentally **sustain the energy flow**; improper control can cause overload.  
+
+---
+
+### 3. Incantation
+
+- In the **ancient language of the "placeholder"**.  
+- Commands the catalyst to set the **resonance state**.  
+- Determines the **shape and direction** of energy flow.  
+
+---
+
+### 4. Resonance State
+
+- The eight known elemental resonances:
+
+| Resonance | Physical Effect |
+|-----------|----------------|
+| Fire | Thermal acceleration |
+| Water | Molecular cohesion |
+| Earth | Structural density |
+| Air | Pressure manipulation |
+| Lightning | Electromagnetic amplification |
+| Ice | Entropy reduction |
+| Nature | Biological growth acceleration |
+| Shadow | Energy absorption |
+
+- Determines **what happens to the material or energy** in the affected area.
+
+---
+
+### 5. Physical Effect Examples (Fire)
+
+#### Fireball
+- Catalyst focuses thermal Aether into a compact sphere.  
+- Air molecules within the sphere accelerate (kinetic energy ↑).  
+- Sphere maintains cohesion due to resonance alignment.  
+- Result: a fiery projectile that travels through the air.
+
+#### Fire Arrow
+- Catalyst shapes thermal Aether along the arrow’s trajectory.  
+- Surrounding air stabilizes it via pressure resonance.  
+- Result: an arrow engulfed in flame that flies precisely.
+
+#### Lava
+- Catalyst concentrates thermal Aether on rock or soil.  
+- Temperature rises above melting point; energy maintains flow as liquid.  
+- Result: molten rock that moves like a river of lava instead of dispersing.
+
+> Core principle: **Aether Flux → Energy acceleration → Resonance shaping → Observable effect**
+
+---
+
+### 6. Training Requirements
+
+- The user must maintain **mental and energetic synchronization** with the catalyst.  
+- Training allows sustaining high-pressure Aether flows without losing control.  
+- Overload can cause:
+  - backfire explosions  
+  - personal injury  
+  - destabilization of the Ley network nearby  
+
+---
+
+### 7. Special Cases: Living Catalysts
+
+- Titans, dragons, and certain magical beasts act as **self-contained catalysts**.  
+- They can perform magic instinctively, without tools or incantations.  
+- Their bodies continuously generate and regulate resonance in a chosen elemental state.  
+
+---
