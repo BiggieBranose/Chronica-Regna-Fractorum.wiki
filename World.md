@@ -110,9 +110,6 @@ Entire regions were scorched.
 
 Forests, grasslands, and life were destroyed. Not a single tree remained.
 
-The supercontinent did not rise into the sky. Only small floating islands exist in some air-dominated zones due to strong pressure resonance.  
-Otherwise, the land remained grounded but utterly ravaged.
-
 Every member of the "placeholder" civilization perished. Their knowledge and bodies were lost to the catastrophe.
 
 Millions of years passed before humans appeared to walk the world once more.
