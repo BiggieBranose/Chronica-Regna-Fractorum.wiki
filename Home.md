@@ -9,3 +9,7 @@ What to do here:
 
 ### Coding
 [> CRF Coding Standard](https://github.com/BiggieBranose/Chronica-Regna-Fractorum/wiki/Coding-Standard)
+
+### World building
+[> Magic](https://github.com/BiggieBranose/Chronica-Regna-Fractorum/wiki/Magic)\
+[> World](https://github.com/BiggieBranose/Chronica-Regna-Fractorum/wiki/World)
