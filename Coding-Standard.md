@@ -3,6 +3,21 @@
 
 Conventions based on [Mantid CPP Standards](https://developer.mantidproject.org/Standards/CPPStandards.html)
 
+## Files
+
+- **Header files**: All header files use the file extension `.h`
+- **Code files**: Code files use the file extension `.cpp`
+
+All `.cpp` files must have a corresponding `.h` file.
+
+File names should be short and descriptive. Use all lower-case for file names. Internal words are separated with an underscore. E.g. `player_class.h`
+
+## Header files
+
+### Layout of header files
+
+
+
 ## Names
 
 All names should be simple, yet descriptive. Avoid long, complicated names. If needed, use abbreviations.
