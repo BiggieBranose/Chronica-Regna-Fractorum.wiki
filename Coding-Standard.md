@@ -3,6 +3,8 @@
 
 Conventions based on [Mantid CPP Standards](https://developer.mantidproject.org/Standards/CPPStandards.html)
 
+If you realize there is something that isn't on this list that you think is needed, add it.
+
 ## Files
 
 - **Header files**: All header files use the file extension `.h`
@@ -16,7 +18,28 @@ File names should be short and descriptive. Use all lower-case for file names. I
 
 ### Layout of header files
 
+The order of content in header files should be the following:
+- `#pragma once` to prevent duplicate imports
+- `#include` directives, in the following order
+  - Local header files
+  - 3rd party library headers
+  - System `#include` directives
+- Any required namespace(s)
+- Forward declarations of other classes
+- Global constants, enums and typedefs
+- Class definition in the following order:
+  - Public methods 
+    - Constants, enums and types
+    - Constructors and destructors
+    - Functions and operators
+  - Protected functions
+  - Private methods
+    - Constants, enums and types
+    - Functions
+    - Variables
+  - Bodies of inline functions and member functions
 
+A header file should usually only contain a single class. The exception is for internal utility classes, and small, highly relevant classes.
 
 ## Names
 
