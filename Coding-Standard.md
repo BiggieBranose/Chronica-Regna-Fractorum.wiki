@@ -3,7 +3,7 @@
 
 ## Names
 
-All names should be simple, yet descriptive. Avoid long, complicated names.
+All names should be simple, yet descriptive. Avoid long, complicated names. If needed, use abbreviations.
 
 | Example names | Description |
 | :-- | :-- |
@@ -14,5 +14,6 @@ All names should be simple, yet descriptive. Avoid long, complicated names.
 ### Files
 
 ### Variables
+- **Constants**: All upper case. Internal words are separated by underscore. E.g. `DEFAULT_SPEED`
 
 ### Functions
