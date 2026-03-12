@@ -2,7 +2,7 @@
 
 The planet is called "placeholder".
 
-Thousands of years before the current time, "placeholder" was a single supercontinent surrounded by deep oceans.
+Millions of years before humans appeared, "placeholder" was a single supercontinent surrounded by deep oceans.
 
 The sky contained an unusual natural phenomenon: a network of faint glowing lines called **Ley Vectors**.
 
@@ -16,11 +16,19 @@ They later named this energy **Aether Flux**.
 
 The civilization that discovered this system was called the "placeholder".
 
-The "placeholder" were not magically gifted by birth. Instead they were engineers and physicists who learned to manipulate **Aether Flux** using technology and mathematics.
+The "placeholder" were not magically gifted by birth. Instead, they were engineers and physicists who learned to manipulate **Aether Flux** using technology and mathematics.
 
 They built their capital exactly where the largest **Ley Vectors** intersected.
 
 This location became the "Placeholder", the place that would later become the **Throne of the Realms**.
+
+To control Aether Flux, they created rare and powerful devices called **catalysts**.  
+Catalysts concentrate energy from the Ley Vectors, allowing a practitioner to direct Aether Flux in precise ways.
+
+Because catalysts were extremely rare, only a few people at a time could wield this power.
+
+The civilization also developed an **incantation system** — a written language carved into caves and monuments.  
+These incantations interact with catalysts to set the resonance of Aether Flux into a desired pattern.
 
 ---
 
@@ -56,146 +64,83 @@ These were called **Elemental Resonances**.
 
 # Early Manipulation of Aether
 
-At first, the "placeholder" civilization only studied these resonances.
+The "Placeholder" first studied these resonances without fully intervening.
 
-They observed that **Ley Vectors acted like natural channels**, guiding Aether Flux across the planet in enormous circulating patterns.
+Ley Vectors acted as natural conduits, guiding Aether Flux across the planet.
 
-Where several Ley Vectors intersected, the surrounding environment behaved strangely:
+Where several intersected, environments behaved strangely:
 
 - storms intensified  
 - plants grew unusually fast  
-- heat gathered in unnatural concentrations  
-- gravity sometimes fluctuated  
+- heat concentrated  
+- gravity fluctuated  
 
-These intersections became centers of research and settlement.
+They built catalysts at these points to control Aether Flux in localized regions.
 
-Over time the civilization developed techniques to **slightly influence the resonance of nearby Aether Flux**.
-
-What later cultures would call *magic* was originally treated as a form of physics.
+Magic as it exists today began as the **application of catalysts using incantations to influence resonance states**.
 
 ---
 
 # The Rise of Resonance Regions
 
-Over centuries of experimentation, scholars began noticing a strange long-term effect.
+Long-term experiments gradually altered Ley Vector patterns.
 
-Repeated manipulation of Aether Flux slowly altered the surrounding Ley Vectors.
+Repeated manipulations caused specific resonance states to dominate in certain regions.
 
-Energy currents began to **favor certain resonance states**.
+The world began developing **natural resonance zones**:
 
-The effect was gradual but persistent.
+- Some areas became extremely hot or dry.  
+- Others developed violent storms or pressurized winds.  
+- Certain zones saw accelerated biological growth.  
 
-Entire regions of the planet began developing dominant resonance characteristics.
-
-Some areas accumulated intense heat.  
-Others produced constant storms or extreme atmospheric pressure.
-
-In some places biological growth accelerated wildly, while other regions became unnaturally cold and still.
-
-The world was slowly dividing into **natural resonance regions**.
-
----
-
-# The Titans
-
-Explorers traveling along the strongest Ley intersections began reporting encounters with enormous entities deep within these regions.
-
-These beings appeared to be living concentrations of Aether Flux.
-
-Each Titan embodied one of the elemental resonances.
-
-Their bodies seemed partially physical and partially composed of energy.
-
-Scholars eventually concluded that the Titans were **natural stabilizing organisms** created by the planet itself.
-
-Where Aether currents became dangerously strong, a Titan eventually formed to regulate the flow.
-
-They absorbed excess resonance and redistributed it through the surrounding Ley network.
-
-In many ways they functioned like biological regulators within a planetary system.
-
-The ancient civilization studied the Titans but rarely attempted to interfere with them.
-
-They understood that the Titans were part of the planet’s natural balance.
-
----
-
-# The Growing Instability
-
-As the centuries passed, manipulation of Aether Flux became increasingly widespread.
-
-Entire cities ran on resonance energy.
-
-Weather was influenced to support agriculture.
-
-Transportation systems used pressure resonance to power enormous airships.
-
-However, every manipulation subtly altered nearby Ley Vectors.
-
-Over thousands of years these small changes accumulated.
-
-The planetary energy network became increasingly unstable.
-
-Resonance regions grew stronger and stronger.
-
-The Titans struggled to regulate the rapidly increasing energy flows.
-
-Eventually the planetary system reached a critical threshold.
+The Titans and other naturally formed magical beings appeared in the strongest Ley intersections.  
+These entities embodied pure resonance and acted as living catalysts.
 
 ---
 
 # The Fracture
 
-The exact moment of the Fracture remains one of the greatest mysteries in recorded history.
+The culmination of centuries of experimentation became known as **The Fracture**.
 
-Ancient records describe a sudden surge of **Aether Flux** throughout the entire Ley network.
+Energy surged uncontrollably through the Ley Vectors.
 
-Energy rushed through the Ley Vectors faster than the Titans could regulate it.
+The planetary crust reacted violently.
 
-Resonance regions intensified simultaneously across the planet.
+Entire regions were scorched.
 
-The crust reacted catastrophically.
+Forests, grasslands, and life were destroyed. Not a single tree remained.
 
-Enormous sections of the supercontinent broke apart along the paths of the Ley Vectors.
+The supercontinent did not rise into the sky. Only small floating islands exist in some air-dominated zones due to strong pressure resonance.  
+Otherwise, the land remained grounded but utterly ravaged.
 
-But instead of collapsing into the oceans, these landmasses were lifted upward by overwhelming concentrations of Aether energy.
+Every member of the "placeholder" civilization perished. Their knowledge and bodies were lost to the catastrophe.
 
-Within hours the surface of the world had transformed.
-
-The supercontinent shattered into massive fragments that rose into the sky.
-
-This event became known as **The Fracture**.
+Millions of years passed before humans appeared to walk the world once more.
 
 ---
 
-# The Realms
+# The Titans and Living Catalysts
 
-After the Fracture, the fragments of the world stabilized as enormous floating continents.
+Titans, dragons, and some other magical beings are **living concentrations of Aether Flux**.
 
-Each fragment was dominated by one of the elemental resonances that had formed before the catastrophe.
+They function as **self-contained catalysts**.  
 
-Because they remain connected to the planetary Ley network, the realms continue to hover high above the original surface of the world.
+- They can manipulate Aether without tools or incantations.  
+- Their bodies naturally resonate in a specific elemental state.  
+- Their existence makes the surrounding Ley Vectors stable, acting as regulators for dangerous resonance zones.
 
-From the ground it is possible to see other realms hanging in the sky like distant continents suspended among the clouds.
-
-Some appear closer depending on how their resonance fields interact.
-
-Travel between them is rare but possible, often requiring ancient routes built along surviving Ley currents.
+Even today, these beings are rare, immense, and incredibly powerful.
 
 ---
 
 # The World Today
 
-The civilization that once understood Aether Flux no longer exists.
+The ancient civilization is gone.
 
-Most of their knowledge was lost during the chaos of the Fracture.
+All their cities, knowledge, and technology vanished during the Fracture.
 
-Modern cultures see the manipulation of Aether Flux simply as **magic**.
+Catalysts remain extremely rare, and only a few people can wield them.
 
-Ruins of the ancient civilization still exist across the realms.
+The entire world still bears scars of the catastrophe.
 
-Ley intersections remain powerful centers of magical activity.
-
-And the Titans — ancient regulators of the planetary energy system — still inhabit the regions where Aether Flux is strongest.
-
-Whether they continue to stabilize the fractured world, or are merely remnants of a broken system, remains uncertain.
+Ley Vectors continue to flow, Titans maintain partial balance, and humans slowly rediscover the patterns of Aether Flux that once ruled the world.
