@@ -1,6 +1,8 @@
 # Coding Standard for CRF
 [Conding standard or convention](https://en.wikipedia.org/wiki/Coding_conventions) for project Chronica Regna Factorum (**CRF**).
 
+Conventions based on [Mantid CPP Standards](https://developer.mantidproject.org/Standards/CPPStandards.html)
+
 ## Names
 
 All names should be simple, yet descriptive. Avoid long, complicated names. If needed, use abbreviations.
@@ -11,9 +13,6 @@ All names should be simple, yet descriptive. Avoid long, complicated names. If n
 | `realTimeMovementCalculationForGame` | Descriptive enough, but too long |
 | `movementCalc` | Descriptive, yet short enough. This is good |
 
-### Files
 
-### Variables
 - **Constants**: All upper case. Internal words are separated by underscore. E.g. `DEFAULT_SPEED`
-
-### Functions
+- **Classes, namespaces, structs, enums, typedefs**: Pascal case
