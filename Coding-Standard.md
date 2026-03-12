@@ -53,8 +53,10 @@ float[2] getCoordinates(Actor actor);
 Example CPP file function definition:
 ```cpp
 /** Sets 2D position of actor
+ *
  * @param actor Pointer to actor to move
  * @param pos Position in 2D space
+ *
  */
 void setActorPosition(Actor* actor, float pos[2]){
     // Code here
