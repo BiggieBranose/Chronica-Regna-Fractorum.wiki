@@ -2,118 +2,107 @@
 
 ## Overview
 
-Magic in "placeholder" is the manipulation of **Aether Flux**, the natural energy field that flows through the planet.
+Magic in "placeholder" is the manipulation of **Aether Flux**, the natural energy flowing through the planet along **Ley Vectors**.
 
-This energy moves through the crust, oceans, and atmosphere along pathways known as **Ley Vectors**.
+Unlike fantasy magic, it follows consistent physical principles:
 
-These currents form a global network that distributes Aether energy throughout the world.
+- Energy exists in the Ley network.  
+- Resonance states determine the effects of Aether Flux.  
+- Catalysts and incantations concentrate and shape this energy.
 
-The ancient civilization once studied this system scientifically.  
-Modern societies simply refer to its manipulation as **magic**.
+Most people cannot wield magic. Only those possessing rare catalysts can direct Ley energy with precision.
 
----
-
-# Aether Flux
-
-Aether Flux is a naturally occurring energy present throughout the planet.
-
-It behaves similarly to several known physical systems:
-
-- fluid currents in the ocean  
-- electromagnetic fields  
-- heat transfer through solid materials  
-
-Rather than remaining static, Aether flows continuously through the planet along Ley Vectors.
-
-These currents connect distant regions of the world into a single energy system.
-
-When Aether accumulates in a location, the surrounding environment begins to change depending on the **resonance state** of that energy.
+Some magical beings, like Titans and dragons, are **living catalysts** and can perform magic naturally.
 
 ---
 
-# Elemental Resonance
+# Catalysts and Incantations
 
-Aether Flux can exist in several stable patterns called **resonance states**.
+**Catalysts** are devices or organisms capable of focusing Ley energy.
 
-Each resonance changes how the energy interacts with the physical world.
+- They concentrate Aether Flux from Ley Vectors into a controlled field.  
+- An **incantation**, written in the ancient language of the "placeholder", sets the energy’s resonance state.  
 
-The eight known resonances correspond to what modern cultures call the elements.
+The process works like this:
 
-| Resonance | Physical Behavior |
-|-----------|------------------|
-| Fire | increases thermal motion and heat |
-| Water | strengthens molecular attraction |
-| Earth | increases density and structural stability |
-| Air | alters pressure and fluid flow |
-| Lightning | amplifies electrical and electromagnetic effects |
-| Ice | reduces entropy and slows molecular movement |
-| Nature | accelerates biological processes |
-| Shadow | absorbs and dissipates energy |
+1. Ley Flux flows into the catalyst, accumulating in its core.  
+2. The user applies an incantation to the catalyst, specifying the resonance state (e.g., fire, water).  
+3. The catalyst radiates energy outward in a pattern determined by the resonance and the incantation.  
 
-A location dominated by one resonance will naturally display environmental traits associated with that resonance.
+Without proper training, attempting to use a catalyst can overwhelm the user.  
+This pressure is **energetic and mental**, not muscular: the user must mentally sustain the flow of Aether and maintain precise synchronization with the catalyst.
 
 ---
 
-# Performing Magic
+# Mechanics of Elemental Manipulation: Fire Example
 
-Using magic requires influencing the resonance of Aether Flux in a small area.
+When a user sets a catalyst to **fire resonance**, the following occurs:
 
-In order to do this, a person must first synchronize their body with the surrounding energy field.
+### Fireball
 
-This synchronization may occur through:
+1. Aether in the catalyst accelerates the kinetic motion of molecules in the surrounding air.  
+2. Energy is focused into a compact sphere.  
+3. The user projects the sphere outward; it maintains cohesion due to resonance alignment.  
 
-- intensive training  
-- specialized tools or catalysts  
-- rare biological traits  
-- contact with strong Ley intersections  
+### Fire Arrow
 
-Once synchronized, a practitioner can shift the resonance of nearby Aether Flux.
+1. Aether is directed along the shape of a projectile (the arrow).  
+2. The catalyst excites thermal motion specifically along the arrow’s path.  
+3. The surrounding air stabilizes the arrow via pressure resonance, preventing premature dissipation.  
 
-For example:
+### Lava
 
-- increasing thermal resonance produces fire  
-- strengthening molecular cohesion allows water manipulation  
-- altering pressure gradients generates wind  
-- reducing entropy causes freezing effects  
+1. Aether is focused on heating rock or earth in contact with the catalyst.  
+2. Thermal energy raises local material above melting point.  
+3. The catalyst maintains heat flow so the molten rock moves as liquid lava instead of dispersing.
 
-Because magic works by manipulating existing energy, it cannot create unlimited power.
-
-Large magical effects require large amounts of surrounding Aether Flux.
+All fire-based effects obey these rules: **Aether accelerates particle motion**, the catalyst concentrates it, and the incantation shapes it.
 
 ---
 
-# Ley Vectors
+# Training Requirements
 
-Ley Vectors are the natural pathways through which Aether Flux flows.
+Even with a catalyst, magic is not trivial:
 
-They form a complex network spanning the entire planet.
+- The user must maintain synchronization with the flux.  
+- Mental discipline prevents energy overload.  
+- A single mistake can backfire, causing burns, explosion, or catastrophic Aether destabilization.  
 
-Where multiple Ley Vectors intersect, Aether Flux becomes highly concentrated.
-
-These intersections are often locations where:
-
-- magic becomes easier to perform  
-- unusual natural phenomena occur  
-- Titans are more likely to appear  
-
-Many ancient cities were built at these intersections because they provided easy access to Aether energy.
-
-Even in the current age, these locations remain extremely important for magical study.
+This is why very few individuals in the current world can effectively wield catalysts.
 
 ---
 
-# Magic in the Fractured World
+# Ley Vectors and Range
 
-After the Fracture, each floating realm became dominated by a particular resonance state.
+Ley Vectors act as **conduits of Aether Flux**.
 
-Because of this, certain types of magic are far stronger within specific realms.
+- Catalysts draw energy from nearby Ley intersections.  
+- The closer a user is to a strong Ley line, the more power the catalyst can harness.  
+- Incantations modulate the flow, specifying which resonance to release and how it behaves.
 
-For example:
+---
 
-- fire magic is strongest in thermal-dominated realms  
-- wind magic is strongest in pressure-dominated realms  
-- nature magic flourishes in biologically active regions  
+# Living Catalysts
 
-Opposing resonance types require far more effort.
+Some creatures are **self-contained catalysts**:
 
-Travelers moving between realms often find their magical abilities behaving differently depending on the local resonance environment.
+- Titans, dragons, and certain magical beasts can manipulate Aether without external tools.  
+- Their bodies are naturally aligned with a specific resonance.  
+- They perform magic instinctively or intentionally without incantations.  
+
+This is why these beings are extraordinarily powerful compared to human users.
+
+---
+
+# Summary
+
+Magic in "placeholder" is:
+
+1. **Energy from Ley Vectors** (Aether Flux)  
+2. **Focused by catalysts or living organisms**  
+3. **Shaped by incantations into specific resonances**  
+4. **Sustained mentally by the practitioner**  
+
+All fire, water, air, or earth effects are **logical results of energy acceleration, molecular manipulation, and resonance shaping**.
+
+Without catalysts or sufficient training, no one can perform magic safely.
