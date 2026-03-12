@@ -22,4 +22,4 @@ All names should be simple, yet descriptive. Avoid long, complicated names. If n
   - **Global scope**: Prefix with `g_`
   - **Static scope**: Prefix with `s_`
   - **Non-static scope**: No prefix
-- **Local variables as loop counters**: These may use very short names, perhaps even just a single character. E.g. `i, j, k` in for-loops.
+- **Local variables as loop counters**: These may use very short, non-descriptive names. E.g. `i, j, k` in for-loops.
