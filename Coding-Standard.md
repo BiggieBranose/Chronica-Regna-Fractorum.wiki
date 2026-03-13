@@ -83,3 +83,17 @@ All names should be simple, yet descriptive. Avoid long, complicated names. If n
   - **Static scope**: Prefix with `s_`
   - **Non-static scope**: No prefix
 - **Local variables as loop counters**: These may use very short, non-descriptive names. E.g. `i, j, k` in for-loops.
+
+## Preprocessors
+
+The use of pre-processors should be minimal and only when necessary. Instead, use alternatives:
+- Use `const` and `typedef` instead of `#define` for constants and type aliases
+- Use functions rather than macros
+
+Other conventions:
+- For `#include` statements, use quotes (`""`) for local header-files and third-party header-files, and angle brackets (`<>`) for system libraries
+- Header files should only include other header files in the project that are necessary
+
+## Classes and Namespaces
+
+- There should only be one namespace or class declared in each header. See [****Layout of header files****](###-Layout-of-header-files) for exception
