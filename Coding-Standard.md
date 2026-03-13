@@ -96,4 +96,4 @@ Other conventions:
 
 ## Classes and Namespaces
 
-- There should only be one namespace or class declared in each header. See [****Layout of header files****](/###-Layout-of-header-files) for exception
+- There should only be one namespace or class declared in each header. See [****Layout of header files****](/#-Layout-of-header-files) for exception
