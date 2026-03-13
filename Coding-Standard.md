@@ -96,4 +96,8 @@ Other conventions:
 
 ## Classes and Namespaces
 
-- There should only be one namespace or class declared in each header. See [****Layout of header files****](/#-Layout-of-header-files) for exception
+- There should only be one namespace or class declared in each header. See ****Layout of header files**** for exception
+- There should only be one namespace or class defined per body file (See exception above). All definitions for that class/namespace should be in a single file (unless this creates an unmanageably large file)
+- Data members should normally be private. Access to data from other classes should be through protected or public methods.
+- Constructors should initialize all its member variables that do not have a default constructor
+- All base classes must have virtual destructors
