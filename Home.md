@@ -1,5 +1,7 @@
 Temporary homepage for wiki.
 
+Info: Uses abbreviation **CRF** for Chronica Regna Factorum
+
 What to do here:
 - Planning
 - Lore
