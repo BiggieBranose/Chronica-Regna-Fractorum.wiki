@@ -14,10 +14,34 @@ sphinx-build --version
 
 ### Linux
 
-1. Install Nix. See [official documentation](https://nixos.org/download/)
-2. Enable experimental features
+1. Install Nix.
+```bash
+sh <(curl --proto '=https' --tlsv1.2 -L https://nixos.org/nix/install) --daemon
+```
+2. Enable experimental features. In `~/.config/nix/nix.conf` or `/etc/nix/nix.conf`, add the following:
+```
+experimental-features = nix-command flakes
+```
+3. Create a flake.nix file. In the project root, run
+```bash
+nix flake init
+```
+4. Configure the flake file. Add the following under `outputs\devShells.default\packages`:
+```
+doxygen
+python3
+python3Packages.sphinx
+python3Packages.furo
+python3Packages.breathe
+```
+5. Run the environment
+```bash
+nix develop
+```
 
 ### Windows
+
+////
 
 ## Setting up Sphinx
 
