@@ -11,6 +11,7 @@ What to do here:
 
 ### Coding
 [> CRF Coding Standard](https://github.com/BiggieBranose/Chronica-Regna-Fractorum/wiki/Coding-Standard)
+[> Setting up Sphinx Documentation](https://github.com/BiggieBranose/Chronica-Regna-Fractorum/wiki/Setting-up-Sphinx-documentation)
 
 ### World building
 [> Magic](https://github.com/BiggieBranose/Chronica-Regna-Fractorum/wiki/Magic)\
