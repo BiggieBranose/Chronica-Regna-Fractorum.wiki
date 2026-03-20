@@ -36,7 +36,7 @@ python3Packages.breathe
 ```
 
 <details>
-<summary><strong>View example file: Flake.nix</strong></summary>
+<summary><strong>View example file: flake.nix</strong></summary>
 <pre>
 <code>
 {
@@ -76,7 +76,7 @@ python3Packages.breathe
 </pre>
 </details>
 
-5. Run the environment
+5. Run the environment. This will have to be done every time you want to use the packages in flake.nix
 ```bash
 nix develop
 ```
@@ -87,7 +87,116 @@ nix develop
 
 ## Setting up Sphinx
 
-After Sphinx is installed, we can run the following command. This will create a Sphinx source directory with a `conf.py` file with the most basic necessities, which can be configured later. This can be run in the project's root directory:
+After Sphinx is installed, we can run the following command. This will create a Sphinx source directory with a `conf.py` file with the most basic necessities, which can be configured later. This can be run in the directory `$root/Code/docs`. If prompted about whether you want to separate the `source` and `build` directory, enter `y` for yes:
 ```bash
 sphinx-quickstart
+```
+
+In the project root, we can also run the following command. It will create what's called a Doxyfile, with all the configurations for setting up Sphinx. We can change the configurations later.
+```bash
+doxygen -g
+```
+
+## Configuring the Doxyfile
+
+The Doxyfile is large, so use the search tool to find the needed configurations. We will configure the Doxyfile relative to `$root/Code/docs`.
+```py
+OUTPUT_DIRECTORY  = doxygen
+INPUT             = ../src
+GENERATE_HTML     = NO
+GENERATE_LATEX    = NO
+GENERATE_XML      = YES
+
+# NOTE! RECURSIVE is only necessary if you have subdirectories with code. If src/ has a lot of files, e.g. external libraries, these will all be added if RECURSIVE = YES
+RECURSIVE         = YES
+```
+
+### Additional configurations:
+```py
+EXTRACT_ALL       = YES
+EXTRACT_PRIVATE   = YES
+EXTRACT_STATIC    = YES
+EXCLUDE           =     # any files or directories to exclude from documentation
+EXCLUDE_PATTERNS  =     # any file patterns to exclude from documentation
+```
+
+## Configuring the `conf.py`
+
+The `conf.py`, found in `docs/source`, should look something like this:
+```py
+import os, sys
+
+# Project configurations – may be changed as wished
+
+project = 'Chronica Regna Factorum'
+copyright = '2026, CRF Team'
+author = 'CRF Dev Team'
+release = '1'
+
+# General configurations – should not be tweaked unless you know what you're doing
+
+sys.path.insert(0, os.path.abspath('..'))
+
+extensions = ['breathe']
+
+template_path = ['templates']
+exclude_patterns = []
+
+breathe_projects = {
+    "Chronica Regna Factorum": "../doxygen/xml"
+}
+breathe_default_project = "Chronica Regna Factorum"
+
+# Configurations for HTML output
+
+html_theme = "furo"
+html_static_path = ['static']
+```
+
+Any configurations later found to be wanted may be added.
+
+## Updating the index file
+
+Find the index file, at `docs/source/index.rst`. The file uses ReStucturedText format.
+
+Configure the `toctree directive` as the following:
+```rst
+.. toctree::
+   :maxdepth: 2
+
+   api/filelist
+```
+
+## Configuring the Makefile and `make.bat`
+
+### Makefile
+
+In the `docs/Makefile`, add the following at the end of the file:
+```Makefile
+# Build docs: Doxygen + breathe + sphinx
+docs: 
+	doxygen ../Doxyfile
+	@if [ -d source/api ]; then rm -rf source/api; fi
+	breathe-apidoc -o source/api doxygen/xml
+	sed -i 's|file/\*|file/*_8h|g' source/api/filelist.rst
+	make html
+```
+
+If you're now located in the `docs/` directory, you can run the command
+```bash
+make docs
+```
+The Makefile will then automatically go through every step of generating the XML files and from that creating the HTML pages
+
+### `make.bat`
+
+////
+
+## Updating .gitignore
+
+The following directories should be ignored:
+```
+Code/docs/build
+Code/docs/doxygen
+Code/docs/source/api
 ```
