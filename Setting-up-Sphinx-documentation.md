@@ -34,6 +34,48 @@ python3Packages.sphinx
 python3Packages.furo
 python3Packages.breathe
 ```
+
+<details>
+<summary><strong>View example file: Flake.nix</strong></summary>
+<pre>
+<code>
+{
+  description = "C/C++ development environment with CMake";
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    flake-utils.url = "github:numtide/flake-utils";
+  };
+  outputs = { self, nixpkgs, flake-utils }:
+    flake-utils.lib.eachDefaultSystem (system:
+      let
+        pkgs = nixpkgs.legacyPackages.${system};
+      in
+      {
+        devShells.default = pkgs.mkShell {
+          name = "Chronica Regna Factorum";
+          packages = with pkgs; [
+            # Build system
+            gdb
+            cmake
+            pkg-config
+            # Documentation
+            doxygen
+            python3
+            python3Packages.sphinx
+            python3Packages.furo
+            python3Packages.breathe
+          ];
+          shellHook = ''
+            echo "C/C++ dev environment ready"
+          '';
+        };
+      });
+}
+
+</code>
+</pre>
+</details>
+
 5. Run the environment
 ```bash
 nix develop
