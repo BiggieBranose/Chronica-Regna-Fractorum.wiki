@@ -200,3 +200,11 @@ Code/docs/build
 Code/docs/doxygen
 Code/docs/source/api
 ```
+
+| What you are documenting | Tags you use |
+| --- | --- |
+| **Function / method** | ``@brief``, ``@param``, ``@return``, ``@throws`` |
+| **Class / struct** | ``@brief``, ``@details`` |
+| **Enum** | ``@brief`` (and ``///<`` for each value) |
+| **Variable / constant** | ``@brief`` |
+| **File** | ``@file``, ``@brief``, ``@author``, etc. |
